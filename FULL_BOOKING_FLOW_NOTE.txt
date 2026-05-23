@@ -1,0 +1,8 @@
+Full booking flow patch:
+- schedule_page.dart fixed to remove overflow and save bookings to Firestore.
+- notifications are created for the selected cleaner when customer confirms booking.
+- services/booking_service.dart includes accept/reject/complete helpers for cleaner dashboard.
+Run:
+flutter clean
+flutter pub get
+flutter run

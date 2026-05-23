@@ -1,0 +1,27 @@
+NEXT MILESTONE SETUP
+====================
+
+1. Run these commands after unzip:
+   flutter clean
+   flutter pub get
+   flutter run
+
+2. Firestore user docs now support these cleaner fields:
+   - adminApprovalStatus: approved | pending
+   - availabilityStatus: online | busy | offline
+   - workDays: map of selected days
+   - startTime
+   - endTime
+   - liveLat
+   - liveLng
+   - fcmToken
+
+3. Firebase Cloud Messaging base is included in code.
+   To finish real push notifications later, add native Android notification channel setup and Firebase Messaging background handlers if you want closed-app notifications.
+
+4. Map now shows only cleaners who are:
+   - role includes cleaner
+   - availabilityStatus == online
+   - adminApprovalStatus == approved
+
+5. Cleaner dashboard updates live location when the cleaner is online.

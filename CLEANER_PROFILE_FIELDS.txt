@@ -1,0 +1,8 @@
+Cleaner profile fields added:
+- serviceArea
+- experience
+- cleaningRate
+- availabilityStatus
+
+If your existing Firestore user documents do not have these fields yet, the app will still work.
+They will be created automatically when the cleaner saves their profile from Edit Cleaner Profile.

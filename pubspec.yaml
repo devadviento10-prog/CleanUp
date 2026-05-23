@@ -1,0 +1,92 @@
+name: cleanup
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  firebase_storage: ^13.0.2
+  firebase_messaging: ^16.0.3
+  google_sign_in: ^6.2.1
+
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  image_picker: ^1.0.7
+  geolocator: ^12.0.0
+
+  flutter_stripe: ^12.6.0
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/Welcome Page img.jpg
+    - assets/images/Clean Up logo.png
+    - assets/images/Signupimage.jpg
+    - assets/images/Signinimage.jpg
+    - assets/images/fpass.jpg
+    - assets/images/Clean Up logo NOBG.png
+
+  fonts:
+    - family: Greycliff
+      fonts:
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Thin.otf
+          weight: 100
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Extra_Light.otf
+          weight: 200
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Light.otf
+          weight: 300
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Regular.otf
+          weight: 400
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Medium.otf
+          weight: 500
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Demi_Bold.otf
+          weight: 600
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Bold.otf
+          weight: 700
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Extra_Bold.otf
+          weight: 800
+
+        - asset: assets/fonts/fonnts.com-Greycliff_CF_Heavy.otf
+          weight: 900
+
+    - family: Arimo
+      fonts:
+        - asset: assets/fonts/Arimo-Regular.ttf
+          weight: 400
+
+        - asset: assets/fonts/Arimo-Italic.ttf
+          weight: 400
+          style: italic
+
+        - asset: assets/fonts/Arimo-Bold.ttf
+          weight: 700
+
+        - asset: assets/fonts/Arimo-BoldItalic.ttf
+          weight: 700
+          style: italic

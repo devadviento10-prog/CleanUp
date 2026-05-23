@@ -1,0 +1,14 @@
+This ZIP was cleaned to remove generated folders and stale APK artifacts that can cause:
+- Invalid file / Error opening archive app-debug.apk
+- Flutter trying to inspect a corrupted old APK
+
+Removed folders/files:
+- build/
+- .dart_tool/
+- android/.gradle/
+- any *.apk artifacts
+
+After unzipping, run:
+flutter clean
+flutter pub get
+flutter run

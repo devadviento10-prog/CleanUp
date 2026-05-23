@@ -1,0 +1,40 @@
+CLEANUP APP NOTIFICATIONS MILESTONE
+
+This build includes:
+1. Firestore in-app notifications for customers and cleaners.
+2. Cleaner badge count on the dashboard bell.
+3. Customer notifications page.
+4. Cleaner notifications page.
+5. Booking-created notification for cleaners.
+6. Booking-accepted / rejected / completed notifications for customers.
+7. FCM token saving to users/{uid}.fcmToken for future real push notifications.
+8. Android POST_NOTIFICATIONS permission.
+
+Important:
+- The app already creates notification documents automatically.
+- Full closed-app push notifications require Firebase Cloud Messaging sending from a backend or Cloud Function.
+- This app saves each user's fcmToken so you can add Cloud Functions later.
+
+Firestore rules must include notifications:
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read, write: if request.auth != null;
+    }
+    match /bookings/{bookingId} {
+      allow read, write: if request.auth != null;
+    }
+    match /notifications/{notificationId} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}
+
+Test flow:
+1. Login as cleaner, set Online.
+2. Login as customer, create a booking.
+3. Cleaner should see red notification badge.
+4. Cleaner accepts/rejects.
+5. Customer should see a notification update.
